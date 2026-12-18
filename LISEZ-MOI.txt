@@ -1,0 +1,3 @@
+Place ta photo dans ce dossier et nomme-la exactement : photo.jpg
+(format carre ou portrait, visage au centre, moins de 1 Mo si possible).
+Tant que la photo n'est pas ajoutee, le site affiche tes initiales AZ.
