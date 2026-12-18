@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Zogbé Zonou Goule Ange, étudiante en informatique (Licence 3).">
+  <title>Zogbé Zonou Goule Ange — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div id="progress" class="progress"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar">
+    <a href="#accueil" class="logo">Ange<span>.</span></a>
+    <button id="menu-btn" class="menu-btn" aria-label="Ouvrir le menu">☰</button>
+    <nav id="menu" class="menu">
+      <a href="#apropos">À propos</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-btn" class="theme-btn" aria-label="Changer de thème">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== ACCUEIL ===== -->
+    <section id="accueil" class="hero">
+      <div class="photo-cadre">
+        <div class="photo-secours">AZ</div>
+        <img id="photo" src="photo.jpg" alt="Photo de Ange" onerror="this.style.display='none'">
+      </div>
+      <p class="hello">Bonjour, je suis</p>
+      <h1>Zogbé Zonou Goule Ange</h1>
+      <p class="titre">Étudiante en informatique — <span id="mot-anime">future spécialiste en cybersécurité</span><span class="curseur">|</span></p>
+      <p class="resume">Je veux me spécialiser en cybersécurité. Mes bases en réseaux et en programmation m’aident à comprendre ce qu’il faut protéger.</p>
+      <div class="boutons">
+        <a href="#projets" class="btn">Voir mes projets</a>
+        <a href="CV.pdf" class="btn btn-clair" download>Télécharger mon CV</a>
+        <a href="#contact" class="btn btn-clair">Me contacter</a>
+      </div>
+      <a href="#chiffres" class="fleche" aria-label="Descendre">↓</a>
+    </section>
+
+    <!-- ===== CHIFFRES ===== -->
+    <section id="chiffres" class="chiffres reveal">
+      <div class="chiffre"><span class="nombre" data-cible="9">9</span><p>projets et travaux</p></div>
+      <div class="chiffre"><span class="nombre" data-cible="4">4</span><p>langages pratiqués</p></div>
+      <div class="chiffre"><span class="nombre" data-cible="5">5</span><p>domaines étudiés</p></div>
+      <div class="chiffre"><span class="nombre" data-cible="3">3</span><p>année de licence</p></div>
+    </section>
+
+    <!-- ===== À PROPOS ===== -->
+    <section id="apropos" class="section reveal">
+      <h2>À propos de moi</h2>
+      <div class="deux-colonnes">
+        <div>
+          <p>Je m'appelle <strong>Zogbé Zonou Goule Ange</strong> et je suis étudiante en troisième année de licence d'informatique, à Abidjan. Ce qui me motive, c'est de comprendre <em>pourquoi</em> les choses fonctionnent : comment un message traverse un réseau, comment un processeur exécute une boucle, comment un site affiche une page.</p>
+          <p>Cette année, je travaille sur la programmation web (HTML, CSS, JavaScript, Django), les réseaux informatiques avec Cisco Packet Tracer, la théorie des graphes et le langage assembleur 68000. J'apprends par la pratique : chaque cours devient un petit projet que je peux montrer.</p>
+          <p>Mon objectif est de me spécialiser en cybersécurité. La programmation est un acquis qui m’aidera à analyser et à sécuriser des applications.</p>
+        </div>
+        <aside class="fiche">
+          <h3>En bref</h3>
+          <ul>
+            <li><strong>Formation :</strong> Licence 3 Informatique</li>
+            <li><strong>Domaines :</strong> réseaux, programmation, algorithmique</li>
+            <li><strong>Ville :</strong> Abidjan, Côte d'Ivoire</li>
+            <li><strong>Langues :</strong> français (très bien), anglais (niveau moyen)</li>
+            <li><strong>Recherche :</strong> un stage, idéalement en cybersécurité ou en réseaux</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== PARCOURS ===== -->
+    <section id="parcours" class="section reveal">
+      <h2>Mon parcours</h2>
+      <div class="timeline">
+        <div class="etape">
+          <span class="date">2026 – 2027</span>
+          <h3>Licence 3 Informatique</h3>
+          <p>Réseaux informatiques (Ethernet, commutation, ARP, adressage IP), programmation web, théorie des graphes (parcours, connexité, arbres, plus courts chemins), microprocesseur et assembleur 68000.</p>
+        </div>
+        <div class="etape">
+          <span class="date">2024 – 2026</span>
+          <h3>Licence 1 et Licence 2 validées</h3>
+          <p>Université Nangui Abrogoua, Abidjan.</p>
+        </div>
+        <div class="etape">
+          <span class="date">2025</span>
+          <h3>Gestionnaire de stock, Baby Boom (supermarché)</h3>
+          <p>Gestion du stock et comptage des produits à Abidjan : une expérience qui m’a appris l’organisation et la rigueur.</p>
+        </div>
+        <div class="etape">
+          <span class="date">2024</span>
+          <h3>Baccalauréat, filière maths-info</h3>
+          <p>Collège Les Princes d’Abidjan, Abobo Akeikoi.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMPÉTENCES ===== -->
+    <section id="competences" class="section reveal">
+      <h2>Compétences</h2>
+      <div class="grille-comp">
+
+        <div class="bloc-comp">
+          <h3>💻 Programmation</h3>
+          <div class="comp"><span>Python</span><div class="barre"><div class="rempli" data-niveau="65" style="width:65%"></div></div></div>
+          <div class="comp"><span>JavaScript</span><div class="barre"><div class="rempli" data-niveau="45" style="width:45%"></div></div></div>
+          <div class="comp"><span>Assembleur 68000</span><div class="barre"><div class="rempli" data-niveau="55" style="width:55%"></div></div></div>
+        </div>
+
+        <div class="bloc-comp">
+          <h3>🌐 Développement web</h3>
+          <div class="comp"><span>HTML</span><div class="barre"><div class="rempli" data-niveau="70" style="width:70%"></div></div></div>
+          <div class="comp"><span>CSS</span><div class="barre"><div class="rempli" data-niveau="55" style="width:55%"></div></div></div>
+          <div class="comp"><span>Django</span><div class="barre"><div class="rempli" data-niveau="35" style="width:35%"></div></div></div>
+        </div>
+
+        <div class="bloc-comp">
+          <h3>🔌 Réseaux</h3>
+          <div class="comp"><span>Cisco Packet Tracer</span><div class="barre"><div class="rempli" data-niveau="65" style="width:65%"></div></div></div>
+          <div class="comp"><span>Adressage IP, ARP, Ethernet</span><div class="barre"><div class="rempli" data-niveau="60" style="width:60%"></div></div></div>
+          <div class="comp"><span>Commutation (tables MAC)</span><div class="barre"><div class="rempli" data-niveau="60" style="width:60%"></div></div></div>
+        </div>
+
+        <div class="bloc-comp">
+          <h3>🧠 Algorithmique</h3>
+          <div class="comp"><span>Parcours de graphes (BFS, DFS)</span><div class="barre"><div class="rempli" data-niveau="65" style="width:65%"></div></div></div>
+          <div class="comp"><span>Plus courts chemins</span><div class="barre"><div class="rempli" data-niveau="55" style="width:55%"></div></div></div>
+          <div class="comp"><span>Arbres et connexité</span><div class="barre"><div class="rempli" data-niveau="60" style="width:60%"></div></div></div>
+        </div>
+      </div>
+      <h3 class="sous-titre">En cours de perfectionnement</h3>
+      <p class="tags"><span>Cybersécurité</span></p>
+      <h3 class="sous-titre">Bureautique et gestion</h3>
+      <p class="tags"><span>Excel</span><span>Gestion de stock</span></p>
+      <h3 class="sous-titre">Qualités</h3>
+      <p class="tags"><span>Persévérante</span><span>Curieuse</span><span>Méthodique</span><span>Esprit d'équipe</span></p>
+    </section>
+
+    <!-- ===== PROJETS ===== -->
+    <section id="projets" class="section reveal">
+      <h2>Projets</h2>
+      <p class="note">Clique sur un projet pour voir les détails.</p>
+      <div class="filtres">
+        <button class="filtre actif" data-filtre="tous">Tous</button>
+        <button class="filtre" data-filtre="web">Web</button>
+        <button class="filtre" data-filtre="reseau">Réseaux</button>
+        <button class="filtre" data-filtre="algo">Algorithmique</button>
+      </div>
+      <div class="grille">
+
+        <article class="carte" data-categorie="web" data-id="ecosignal" tabindex="0">
+          <span class="statut prevu">En conception</span>
+          <h3>EcoSignal (projet de groupe)</h3>
+          <p>Signaler les dépôts sauvages et vérifier qu’ils ont été nettoyés.</p>
+          <p class="tags"><span>Django</span><span>MySQL</span><span>Géolocalisation</span></p>
+        </article>
+
+        <article class="carte" data-categorie="web" data-id="vitrinauva" tabindex="0">
+          <span class="statut prevu">En conception</span>
+          <h3>Vitrinauva Market</h3>
+          <p>Place de marché qui met en relation vendeurs et clients en Côte d’Ivoire.</p>
+          <p class="tags"><span>Web</span><span>Responsive</span><span>FCFA</span></p>
+        </article>
+
+        <article class="carte" data-categorie="web" data-id="notes" tabindex="0">
+          <span class="statut en-cours">En cours</span>
+          <h3>Suivi des notes</h3>
+          <p>Application qui calcule les moyennes pondérées par matière et par semestre.</p>
+          <p class="tags"><span>Django</span><span>Python</span><span>Chart.js</span></p>
+        </article>
+
+        <article class="carte" data-categorie="web" data-id="taches" tabindex="0">
+          <span class="statut prevu">Prévu</span>
+          <h3>Gestionnaire de tâches</h3>
+          <p>Organiser ses tâches par catégorie et date limite, avec comptes utilisateurs.</p>
+          <p class="tags"><span>Django</span><span>SQLite</span></p>
+        </article>
+
+        <article class="carte" data-categorie="web" data-id="vitrine" tabindex="0">
+          <span class="statut prevu">Prévu</span>
+          <h3>Site vitrine avec réservation</h3>
+          <p>Site d'un commerce local avec réservation en ligne et espace administrateur.</p>
+          <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+        </article>
+
+        <article class="carte" data-categorie="reseau" data-id="lan" tabindex="0">
+          <span class="statut fini">Terminé</span>
+          <h3>Premier réseau local</h3>
+          <p>Réseau de 5 PC, 2 switchs et 1 routeur : adressage, ping, ARP et encapsulation.</p>
+          <p class="tags"><span>Packet Tracer</span><span>IP</span><span>ARP</span></p>
+        </article>
+
+        <article class="carte" data-categorie="reseau" data-id="ethernet" tabindex="0">
+          <span class="statut fini">Terminé</span>
+          <h3>Ethernet, commutation et ARP</h3>
+          <p>Tables MAC, inondation, hub contre switch, domaines de collision et de diffusion.</p>
+          <p class="tags"><span>Packet Tracer</span><span>Ethernet</span><span>Switch</span></p>
+        </article>
+
+        <article class="carte" data-categorie="algo" data-id="asm" tabindex="0">
+          <span class="statut fini">Terminé</span>
+          <h3>Programme assembleur 68000</h3>
+          <p>Saisie de 8 valeurs, recherche du minimum et de son indice, affichage.</p>
+          <p class="tags"><span>68000</span><span>Boucles</span><span>Tableaux</span></p>
+        </article>
+
+        <article class="carte" data-categorie="algo" data-id="graphes" tabindex="0">
+          <span class="statut fini">Étudié</span>
+          <h3>Théorie des graphes</h3>
+          <p>Parcours en largeur et en profondeur, connexité, arbres, plus courts chemins.</p>
+          <p class="tags"><span>BFS</span><span>DFS</span><span>Graphes</span></p>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="cv" class="section reveal">
+      <h2>Mon CV</h2>
+      <p>Mon parcours, mes compétences et mes projets sur une page.</p>
+      <p class="boutons" style="justify-content:flex-start"><a class="btn" href="CV.pdf" target="_blank">Voir mon CV</a> <a class="btn btn-clair" href="CV.pdf" download="CV_Zogbe_Ange.pdf">Télécharger (PDF)</a></p>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section reveal">
+      <h2>Me contacter</h2>
+      <div class="deux-colonnes">
+        <div>
+          <p>Une question, une proposition de stage ou de collaboration ? Écris-moi, je réponds avec plaisir.</p>
+          <ul class="coordonnees">
+            <li>📧 <a href="mailto:angezogbe71@gmail.com">angezogbe71@gmail.com</a></li>
+            <li>📞 <a href="tel:+2250143351066">01 43 35 10 66</a></li>
+            <li>📍 Abidjan, Côte d'Ivoire</li>
+          </ul>
+        </div>
+        <form id="form-contact" novalidate>
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom">
+          <small class="erreur" id="err-nom"></small>
+
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email">
+          <small class="erreur" id="err-email"></small>
+
+          <label for="message">Message <span id="compteur" class="compteur">0 / 500</span></label>
+          <textarea id="message" name="message" rows="5" maxlength="500"></textarea>
+          <small class="erreur" id="err-message"></small>
+
+          <button type="submit" class="btn">Préparer l’e-mail</button>
+          <p id="succes" class="succes" hidden>Votre messagerie va s’ouvrir : il reste à envoyer le message.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="annee">2026</span> Zogbé Zonou Goule Ange — Portfolio réalisé en HTML, CSS et JavaScript</p>
+  </footer>
+
+  <button id="haut" class="haut" aria-label="Retour en haut">↑</button>
+
+  <!-- ===== FENÊTRE DE DÉTAIL D'UN PROJET ===== -->
+  <div id="modal" class="modal" hidden>
+    <div class="modal-fond" id="modal-fond"></div>
+    <div class="modal-boite" role="dialog" aria-modal="true" aria-labelledby="modal-titre">
+      <button id="modal-fermer" class="modal-fermer" aria-label="Fermer">✕</button>
+      <h3 id="modal-titre"></h3>
+      <p id="modal-statut" class="statut"></p>
+      <div id="modal-corps"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
